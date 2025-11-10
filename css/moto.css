@@ -1,0 +1,181 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+}
+
+.header{
+    top: 0;
+    left: 0;
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+}
+/* barre de navigation */
+.header #title{
+    color: #fff;
+    text-decoration: none;
+    font-size:1.3rem;
+    font-weight: 900;
+    text-shadow: 2px 2px 5px #fff;
+    letter-spacing: 1.2px;
+}
+.header #title:hover {
+    transform: scale(1.1);
+    transform-origin: center;
+    transition: transform 0.5s ease;
+}
+.header .navbar{
+    display: flex;
+    flex-direction: row;
+    flex-shrink: inherit;
+    position: fixed;
+    justify-content: space-between;
+    min-width: 400px;
+    width: 100%;
+    height: 5%;
+    background-color: #0000007c;
+    padding: 10px;
+}
+.header .navbar .navi{
+    position: relative;
+    left: 40px;
+    display: flex;
+    flex-wrap: nowrap;
+    list-style: none;
+    justify-content: space-around;
+}
+.header .navbar .navitem{
+    position: relative;
+    top: 3px;
+    margin-right: 2rem ;
+    color: #cfcece;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 800;
+    padding: 5px 10px;
+    border-radius: 30px;
+    z-index: 1000;
+}
+.header .navbar .navitem:hover{
+    text-decoration: none;
+    color: #fff;
+    position: relative;
+    text-shadow: 0 0 3px #ffffff;
+    background: #0011ff;
+    transition: color 1s ease, text-shadow 0.5s ease, background 0.5s ease;
+}
+.navitem.active{
+    color: #fff;
+    text-shadow: 0 0 3px #ffffff;
+    background: #0011ff;
+}
+.header .navbar .search{
+    position: relative;
+    display: flex;
+    background-color: #fff;
+    border: #ffffff;
+    border-radius: 30px;
+    padding:3px 5px;
+    height: 20px;
+}
+.header .navbar #insearch{
+    position: relative;
+    top: 1px;
+}
+.navicon{
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+.header .navbar .search #insearch{
+    border-style: none;
+    outline: none;
+}
+
+/* body */
+body{
+    height: 100%;
+    width: 100%;
+    background-color: #000;
+}
+.categorie{  
+    position: relative;
+    top: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #000;
+    justify-content: space-around;
+}
+.categorie .card{
+    width: 320px;
+    border: 2px solid #000552d5;
+    box-shadow: 0 0 30px #000552d5;
+    overflow: hidden;
+    background-color: #000;
+    color: #cfcece;
+    margin-bottom: 100px;
+}
+.contenu{
+    text-align: center;
+}
+.contenu h2{
+    padding: 20px;
+}
+.categorie .card img{
+    width: 100%;
+    height: 200px;
+    background: #fff;
+}
+.categorie .card img:hover{
+    transform: scale(1.03) translate(0, -3px);
+    transition: .4s ease;
+}
+.car{
+    height: 100%;
+    width: 100%;
+}
+.achat{
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    margin: 10px 0;
+}
+.achat a{
+    text-decoration: none;
+    padding: 10px 20px;
+    color: #cfcece;
+    background-color: #0011ff;
+    border-radius: 30px;
+}
+.louer select{
+    outline: none;
+    color: #000;
+}
+.achat .louer option{
+    color: #000;
+}
+.achat a:hover{
+    color: #0011ff;
+    background-color: #cfcece;
+    transition: .4s ease;
+}
+.cat{
+    position: relative;
+    top: 80px;
+    text-align: center;
+}
+@media screen and (max-width: 770px){
+    .header .navbar{
+        flex-direction: column;
+        height: auto;
+    }
+    .header .navbar .navi{
+        flex-direction: column;
+    }
+    .header .navbar .navitem{
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+}
